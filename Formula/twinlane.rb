@@ -1,9 +1,9 @@
 class Twinlane < Formula
   desc "Clean macOS and Linux build lanes on your own Apple-silicon hardware"
   homepage "https://twinlane.dev"
-  url "https://github.com/twinlane/homebrew-twinlane/releases/download/v0.1.1/twinlane-0.1.1-arm64.zip"
-  sha256 "39169c34d3ea828a7163f51eb04093832e02e4110f55030d28f38d525362128b"
-  version "0.1.1"
+  version "0.1.2"
+  url "https://github.com/twinlane/homebrew-twinlane/releases/download/v0.1.2/twinlane-0.1.2-arm64.zip"
+  sha256 "88f7163ddb1dc070f3bab2bf76f1edad44048635f78bffd27d6ddd64605697be"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -11,12 +11,16 @@ class Twinlane < Formula
 
   def install
     bin.install "twinlaned", "twinlane"
+    prefix.install "Twinlane.app" # menu bar icon
   end
 
   def caveats
     <<~EOS
       Connect this host to your dashboard:
         twinlaned connect
+      Show the menu bar icon:
+        open #{opt_prefix}/Twinlane.app
+      Full setup: https://twinlane.dev (docs/install.md in the repository)
     EOS
   end
 
