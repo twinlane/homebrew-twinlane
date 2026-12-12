@@ -9,7 +9,9 @@ Requires an Apple-silicon computer with macOS 15 or later.
 ## Install
 
 ```sh
-brew install twinlane/twinlane/twinlane
+brew tap twinlane/twinlane
+brew trust twinlane/twinlane      # recent Homebrew versions ask you to trust third-party taps
+brew install twinlane
 ```
 
 Or download `twinlane-<version>-arm64.zip` from [Releases](../../releases), unzip it, and move
