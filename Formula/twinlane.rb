@@ -1,9 +1,9 @@
 class Twinlane < Formula
   desc "Clean macOS and Linux build lanes on your own Apple-silicon hardware"
   homepage "https://twinlane.dev"
-  version "0.2.2"
-  url "https://github.com/twinlane/homebrew-twinlane/releases/download/v0.2.2/twinlane-0.2.2-arm64.zip"
-  sha256 "7bc6257c1996a9877f4d73916e155bc8ad93afdc529f8d951f7e828eb6bd06b0"
+  version "0.2.3"
+  url "https://github.com/twinlane/homebrew-twinlane/releases/download/v0.2.3/twinlane-0.2.3-arm64.zip"
+  sha256 "e265f28427f60d9562064918d3554262a3c605cdeca9cb28749260123cc2c318"
   license "Apache-2.0"
 
   depends_on arch: :arm64
