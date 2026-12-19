@@ -1,9 +1,11 @@
+# Homebrew formula template. Release builds are signed and notarized by scripts/release.sh.
+# Published copy: github.com/twinlane/homebrew-twinlane (Formula/twinlane.rb), release zips in its Releases.
 class Twinlane < Formula
   desc "Clean macOS and Linux build lanes on your own Apple-silicon hardware"
   homepage "https://twinlane.dev"
-  version "0.2.6"
-  url "https://github.com/twinlane/homebrew-twinlane/releases/download/v0.2.6/twinlane-0.2.6-arm64.zip"
-  sha256 "1e1995d421ca8991640bbd942d72f43168f39e5029c990c66561df90a8bd086b"
+  version "0.2.7"
+  url "https://github.com/twinlane/homebrew-twinlane/releases/download/v0.2.7/twinlane-0.2.7-arm64.zip"
+  sha256 "937de8c545070d6e46f3187bf31085bd6bb9e20fb8250ca8757c85cddf3cc35a"
   license "Apache-2.0"
 
   depends_on arch: :arm64
